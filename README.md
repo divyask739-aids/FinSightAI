@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # FinSight AI
 
 **FinSight AI** is a full-stack personal finance platform that helps users track income and expenses, set budgets, monitor savings goals, and understand their money through AI-powered insights.
@@ -165,3 +166,7 @@ DATABASE_URL=postgresql+psycopg2://user:password@localhost:5432/finsight
 ## License
 
 This project was built as a portfolio application. You may adapt it for personal or educational use.
+=======
+# FinSightAI
+AI-powered financial insights and analytics platform
+>>>>>>> ea66f7b1a875d6cd0d9e7acd7911154d2dbea74b
